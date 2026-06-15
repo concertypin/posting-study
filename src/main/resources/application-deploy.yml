@@ -1,8 +1,0 @@
-spring:
-  autoconfigure:
-    exclude: []
-  datasource:
-    driver-class-name: com.mysql.cj.jdbc.Driver
-    url: REDACTED_URL
-    username: REDACTED_USERNAME
-    password: REDACTED_PASSWORD
